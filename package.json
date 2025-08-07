@@ -1,0 +1,16 @@
+{
+  "name": "spa-calendar",
+  "version": "1.0.0",
+  "description": "This is a Google Calendar Integration & Spa Management System that connects to Google Calendar API , fetches events and filters massages and store them into mongodb ",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Niv Arad",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "googleapis": "^155.0.0",
+    "mongodb": "^6.18.0"
+  }
+}
