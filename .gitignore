@@ -1,0 +1,53 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Visual Studio Code
+.vscode/
+
+# Build folders
+dist/
+build/
+
+# Dependency folders
+*.egg-info/
+.venv/
+venv/
+
+# Compiled files
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# IDEs
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+
+
+# Credentials 
+google-credentials.json
+oauth-token.json
+token.json
