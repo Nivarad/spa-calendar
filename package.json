@@ -4,7 +4,12 @@
   "description": "This is a Google Calendar Integration & Spa Management System that connects to Google Calendar API , fetches events and filters massages and store them into mongodb ",
   "main": "index.js",
   "scripts": {
-    "test": "test"
+    "test": "test",
+    "start" : "node index.js",
+    "dev": "node index.js",
+    "test-env": "node ./tests/test-env.js",
+    "test-token-storage" : "node ./tests/token-storage.js"
+
   },
   "author": "Niv Arad",
   "license": "MIT",
